@@ -80,19 +80,6 @@ const closeFilter = document.getElementById("close-filter");
 <!-- INFORMATION OM SPILLET -->
         <div class="product-info">
 
-<!-- FLAG I HØJRE SIDE -->
-    
-        <div class="language-buttons">
-
-        <button type="button" class="language-button" aria-label="English">
-            <img src="img/eng-flag.png" alt="English">
-        
-        </button>
-
-            <button type="button" class="language-button" aria-label="Dansk">
-            <img src="img/dansk-flag.png" alt="Dansk">
-
-        </button>
 
             <h3 class="product-title">
                 ${product.title}
