@@ -106,10 +106,6 @@ const closeFilter = document.getElementById("close-filter");
 
             </span>
 
-            <span class="product-rating">
-                ⭐ ${product.rating}/5
-            </span>
-
             </div>
 
 <!-- SE MERE KNAP -->
