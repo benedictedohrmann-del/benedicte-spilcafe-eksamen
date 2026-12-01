@@ -74,14 +74,6 @@ const closeFilter = document.getElementById("close-filter");
             class="product-image"
             >
 
-<!-- Spiltype ikon øverst til venstre -->
-            ${gameIcon ? `
-            <img
-                src="${gameIcon}"
-                class="game-type-icon icon-top"
-                alt="${product.gameType}"
-                >
-                ` : ""}
         </div>
 
 
@@ -142,15 +134,6 @@ const closeFilter = document.getElementById("close-filter");
                 </button>
 
             </div>
-
-<!-- Spiltype ikon nederst til højre -->
-            ${gameIcon ? `
-                <img
-                    src="${gameIcon}"
-                    class="game-type-icon icon-bottom"
-                    alt="${product.gameType}"
-                >
-            ` : ""}
 
         `;
 
