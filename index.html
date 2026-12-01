@@ -21,39 +21,50 @@
 
         <main>
 
-<!-- SØGNING OG FILTERKNAP -->
-            <div class="search-container">
+<div class="search-container">
 
-                <input
-                    type="search"
-                    id="search-input"
-                    placeholder="Søg efter spil"
-                    class="search-input"
-                    aria-label="Søg efter spil"
-                >
+    <!-- SORTERING -->
+    <div class="sort-control">
+        <select
+            id="predefined-search"
+            class="predefined-select"
+            aria-label="Sorter spil"
+        >
+            <option value="">Sortér efter</option>
+            <option value="populaere">Navn A-Å</option>
+            <option value="populaere">Spilletid</option>
+            <option value="populaere">Stemning</option>
+            <option value="populaere">Antal spillere</option>
+            <option value="populaere">Faldende</option>
+        </select>
 
-                <select
-                    id="predefined-search"
-                    class="predefined-select"
-                    aria-label="Sorter spil"
-                >
-                    <option value="">Sorter efter</option>
-                    <option value="populaere">Navn A-Å </option>
-                    <option value="populaere">Spilletid</option>
-                    <option value="populaere">Stemning</option>
-                    <option value="populaere">Antal spillere</option>
-                    <option value="populaere">Faldende</option>
-                </select>
+        <img src="img/sorter.png" class="sort-icon" alt="">
+    </div>
 
-                <button
-                    type="button"
-                    id="filter-toggle"
-                    class="filter-button"
-                >
-                    <span>Filtrer</span>
-                </button>
+    <!-- FILTER -->
+    <button
+        type="button"
+        id="filter-toggle"
+        class="filter-button"
+    >
+        <span>Filtrer</span>
+        <img src="img/filtknap.png" class="filter-icon" alt="">
+    </button>
 
-            </div>
+    <!-- SØGNING -->
+    <div class="search-field">
+        <input
+            type="search"
+            id="search-input"
+            placeholder="Søg spil"
+            class="search-input"
+            aria-label="Søg efter spil"
+        >
+
+        <img src="img/soegeknap.png" class="search-icon" alt="">
+    </div>
+
+</div>
 
 
 <!-- FILTERPANEL -->
