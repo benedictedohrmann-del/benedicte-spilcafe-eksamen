@@ -608,13 +608,23 @@ footer {
     color: var(--dark-gray);
 }
 
-/* KATEGORIKNAPPER */
 
-.game-container {
+/* Kategorierne skal passe ind i deres kolonner */
+.category-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Kategoriknapper */
+.category-button {
     width: 100%;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 25px;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 25px 20px;
+    font-size: clamp(24px, 3vw, 40px);
+    text-align: center;
+    overflow-wrap: break-word;
 }
 
 .line {
