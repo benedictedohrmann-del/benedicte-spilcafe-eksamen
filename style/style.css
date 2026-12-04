@@ -609,260 +609,101 @@ footer {
 }
 
 
-/* Kategorierne skal passe ind i deres kolonner */
-.category-buttons {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
+/* KATEGORIKORT I FILTERPANELET */
+
+.filter-panel {
+    width: min(400px, 100vw);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Kategoriknapper */
-.category-button {
+/* Indholdet i filteret skal kunne scrolles */
+.filter-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 16px;
+}
+
+/* Container med kategorikort */
+.filter-panel .game-container {
     width: 100%;
-    min-width: 0;
+    max-width: none;
+    padding: 8px;
+    margin: 0;
     box-sizing: border-box;
-    padding: 25px 20px;
-    font-size: clamp(24px, 3vw, 40px);
-    text-align: center;
-    overflow-wrap: break-word;
 }
 
-.line {
-    width: 100%;
-    height: 3px;
-    background-color: black;
-    margin-bottom: 18px;
-}
-
-.game-categories {
+/* Kortene står i én kolonne */
+.filter-panel .game-categories {
     display: grid;
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-    gap: 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    width: 100%;
 }
 
-.category {
-    min-width: 0;
-    height: 90px;
-    border: none;
-    border-radius: 12px;
-    box-shadow: 6px 6px 0 black;
+/* Mindre kategorikort */
+.filter-panel .game-categories .category {
+    width: 100%;
+    height: 82px !important;
+    min-height: 82px !important;
+    max-height: 82px;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 20px;
-    font-size: 38px;
-    font-weight: bold;
-    color: white;
-    -webkit-text-stroke: 1.5px black;
-    cursor: pointer;
-    transition: transform 0.2s;
+
+    padding: 0 18px !important;
+    margin: 0;
+
+    font-size: 27px !important;
+    line-height: 1.1;
+    text-align: left;
+
+    border-radius: 22px;
+    box-shadow: 8px 8px 0 black;
+    box-sizing: border-box;
 }
 
-.icon {
-    font-size: 55px;
-    -webkit-text-stroke: 0;
+/* Ikoner til højre */
+.filter-panel .game-categories .icon {
+    position: static;
+    flex-shrink: 0;
+    font-size: 28px !important;
+    margin-left: 12px;
 }
 
-.card-games {
+/* Kortfarver */
+.filter-panel .card-games {
     background-color: #91d09e;
 }
 
-.strategy {
+.filter-panel .strategy {
     background-color: #f5e95e;
 }
 
-.party-games {
+.filter-panel .party-games {
     background-color: #ff4380;
 }
 
-.quiz-games {
+.filter-panel .quiz-games {
     background-color: #ff784b;
 }
 
-.category:hover {
-    transform: translateY(-4px);
-}
-
-/* TABLET */
-
-@media (max-width: 768px) {
-    .container {
-        width: calc(100% - 24px);
-        margin: 12px auto;
-        padding: 24px 16px;
-        border-radius: 35px 35px 0 0;
-    }
-
-    .filter-panel {
-        width: 100%;
-        right: -100%;
-    }
-
-    .filter-panel.active {
-        right: 0;
-    }
-
-    .search-container {
-        gap: 18px 10px;
-    }
-
-    .predefined-select,
-    .filter-button,
-    .search-input {
-        height: 90px;
-        border-width: 4px;
-        border-radius: 38px;
-        font-size: clamp(20px, 4vw, 32px);
-    }
-
-    .predefined-select {
-        padding: 0 55px 0 24px;
-    }
-
-    .sort-icon,
-    .filter-icon,
-    .search-icon {
-        width: 38px;
-        height: 38px;
-    }
-
-    .sort-icon {
-        right: 16px;
-    }
-
-    .filter-button {
-        gap: 10px;
-        padding: 0 12px;
-    }
-
-    .search-input {
-        padding: 0 70px 0 24px;
-    }
-
-    .search-icon {
-        right: 20px;
-    }
-
-    .game-container {
-        padding: 20px 8px;
-    }
-
-    .game-categories {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-    }
-
-    .category {
-        min-width: 0;
-        height: 75px;
-        padding: 0 12px;
-        font-size: clamp(18px, 3.5vw, 28px);
-    }
-
-    .icon {
-        font-size: clamp(28px, 5vw, 42px);
-    }
-
-    .product-info {
-        padding: 24px;
-    }
-
-    .product-image {
-        height: 300px;
-    }
-}
-
-/* MOBIL */
-
+/* Mobil */
 @media (max-width: 600px) {
-    .container {
-        width: 100%;
-        margin: 0;
-        padding: 22px 14px;
-        border-radius: 28px 28px 0 0;
+    .filter-panel .game-categories .category {
+        height: 72px !important;
+        min-height: 72px !important;
+        max-height: 72px;
+        font-size: 24px !important;
+        padding: 0 15px !important;
     }
 
-    header {
-        margin-bottom: 28px;
-    }
-
-    header h1 {
-        font-size: 2rem;
-    }
-
-    .search-container {
-        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-        gap: 12px 8px;
-    }
-
-    .predefined-select,
-    .filter-button,
-    .search-input {
-        height: 70px;
-        border-width: 3px;
-        border-radius: 28px;
-        font-size: 18px;
-    }
-
-    .predefined-select {
-        padding: 0 38px 0 16px;
-    }
-
-    .sort-icon,
-    .filter-icon,
-    .search-icon {
-        width: 28px;
-        height: 28px;
-    }
-
-    .sort-icon {
-        right: 12px;
-    }
-
-    .filter-button {
-        gap: 6px;
-        padding: 0 8px;
-    }
-
-    .search-input {
-        padding: 0 55px 0 18px;
-    }
-
-    .search-icon {
-        right: 16px;
-    }
-
-    .game-categories {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .category {
-        height: 66px;
-        font-size: 24px;
-    }
-
-    .product-image {
-        height: 230px;
-    }
-
-    .product-info {
-        padding: 20px;
-    }
-
-    .product-title {
-        font-size: 1.5rem;
-    }
-
-    .product-description {
-        font-size: 1rem;
-    }
-
-    .product-meta {
-        flex-wrap: wrap;
-        gap: 12px;
-    }
-
-    .section-title {
-        font-size: 2.5rem;
+    .filter-panel .game-categories .icon {
+        font-size: 25px !important;
     }
 }
