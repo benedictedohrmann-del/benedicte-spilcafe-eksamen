@@ -12,7 +12,6 @@ const products = [
         category: "Kold sved",
         duration: 120,
         durationLabel: "120+ min.",
-        language: "Engelsk",
         image: "https://placehold.co/300x200?text=Poker"
     },
     {
@@ -26,7 +25,6 @@ const products = [
         category: "Hjernekraft",
         duration: 90,
         durationLabel: "90 min.",
-        language: "Dansk, engelsk",
         image: "https://placehold.co/300x200?text=Catan"
     },
     {
@@ -40,7 +38,6 @@ const products = [
         category: "Hjernekraft",
         duration: 120,
         durationLabel: "120+ min.",
-        language: "Dansk, engelsk",
         image: "https://placehold.co/300x200?text=Risk"
     },
     {
@@ -54,7 +51,6 @@ const products = [
         category: "Legende",
         duration: 30,
         durationLabel: "30 min.",
-        language: "Engelsk, dansk",
         image: "https://placehold.co/300x200?text=Ludo"
     },
     {
@@ -68,7 +64,6 @@ const products = [
         category: "Hjernekraft",
         duration: 60,
         durationLabel: "60 min.",
-        language: "Dansk",
         image: "https://placehold.co/300x200?text=Bezzerwizzer"
     },
     {
@@ -82,7 +77,6 @@ const products = [
         category: "Legende",
         duration: 30,
         durationLabel: "30 min.",
-        language: "Engelsk",
         image: "https://placehold.co/300x200?text=Cards+Against+Humanity"
     },
     {
@@ -96,7 +90,6 @@ const products = [
         category: "Spænding",
         duration: 30,
         durationLabel: "30 min.",
-        language: "Engelsk, dansk",
         image: "https://placehold.co/300x200?text=Uno"
     },
     {
@@ -110,7 +103,6 @@ const products = [
         category: "Fordybelse",
         duration: 30,
         durationLabel: "30 min.",
-        language: "Dansk, engelsk",
         image: "https://placehold.co/300x200?text=Kalaha"
     },
     {
@@ -124,7 +116,6 @@ const products = [
         category: "Hjernekraft",
         duration: 30,
         durationLabel: "30 min.",
-        language: "Engelsk",
         image: "https://placehold.co/300x200?text=Skak"
     },
     {
@@ -138,7 +129,6 @@ const products = [
         category: "Spænding",
         duration: 10,
         durationLabel: "10+ min.",
-        language: "Dansk og engelsk",
         image: "https://placehold.co/300x200?text=500"
     },
     {
@@ -152,7 +142,6 @@ const products = [
         category: "Hjernekraft",
         duration: 30,
         durationLabel: "30+ min.",
-        language: "Dansk og engelsk",
         image: "https://placehold.co/300x200?text=Monopoly"
     },
     {
@@ -166,7 +155,6 @@ const products = [
         category: "Hjernekraft",
         duration: 10,
         durationLabel: "10+ min.",
-        language: "Dansk",
         image: "https://placehold.co/300x200?text=Hitster"
     }
 ];
