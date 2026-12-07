@@ -46,8 +46,8 @@
 
 
 // 4. ANTAL SPILLERE
-    const minPlayersInput = document.getElementById("min-price").value;
-    const maxPlayersInput = document.getElementById("max-price").value;
+    const minPlayersInput = document.getElementById("min-players").value;
+    const maxPlayersInput = document.getElementById("max-players").value;
 
     const minPlayers = minPlayersInput !== "" ? Number(minPlayersInput) : null;
     const maxPlayers = maxPlayersInput !== "" ? Number(maxPlayersInput) : null;
@@ -65,7 +65,7 @@
     }
 
 
-// 5. SVÆRHEDSGRAD
+// 5. Ratings
     const rating = document.querySelector(
         'input[name="rating"]:checked'
     )?.value;
